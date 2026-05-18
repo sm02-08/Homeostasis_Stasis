@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://b0icbgochbrqf" path="res://minigames/ui/pressure_game.tscn" id="3_272bh"]
 [ext_resource type="PackedScene" uid="uid://yjj0hlrkst1f" path="res://minigames/ui/health_ui.tscn" id="3_lquwl"]
 [ext_resource type="PackedScene" uid="uid://dtw2a33qipnn0" path="res://minigames/ui/barcode_game.tscn" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://xevfkmurb2vj" path="res://color_rect.gd" id="5_kek77"]
 [ext_resource type="PackedScene" uid="uid://1rwck0pj0ur" path="res://game_over_screen.tscn" id="8_5vw27"]
 
 [node name="Main" type="Node2D" unique_id=1604128488]
@@ -23,6 +24,21 @@ offset_left = 420.0
 offset_top = 238.0
 offset_right = 460.0
 offset_bottom = 278.0
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=971981194]
+offset_left = 242.0
+offset_top = 243.0
+offset_right = 362.0
+offset_bottom = 945.0
+color = Color(0.972549, 0.5254902, 0.11764706, 1)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1567903120]
+offset_left = 240.0
+offset_top = 205.0
+offset_right = 361.0
+offset_bottom = 353.0
+color = Color(0.015686275, 0.019607844, 0.023529412, 1)
+script = ExtResource("5_kek77")
 
 [node name="Overlay" type="TextureRect" parent="." unique_id=1890372018]
 offset_right = 1902.0001
