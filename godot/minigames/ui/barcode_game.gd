@@ -5,7 +5,7 @@ signal DepleteHeart
 signal AllBarcodesScanned # Emits every time a set of targets is successfully completed
 
 # Game Configuration
-const TARGET_COUNT: int = 10 # How many correct scans per loop cycle
+const TARGET_COUNT: int = 3 # How many correct scans per loop cycle
 var codes_remaining: int = TARGET_COUNT
 
 # The current single barcode number the user needs to find (from 1 to 30)
